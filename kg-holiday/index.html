@@ -1,0 +1,1417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELARIS – Travel & Holidays | Beyond Journeys</title>
+    <meta
+      name="description"
+      content="ELARIS – Travel & Holidays, powered by KAAVYA GROUPS. Luxury holidays in India, timeshare membership plans, holiday packages, private resorts and cruises."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="siteHeader">
+      <div class="container nav-wrap">
+        <a href="#top" class="brand" aria-label="ELARIS home">
+          <div class="brand-mark">E</div>
+          <div class="brand-text">
+            <strong>ELARIS</strong>
+            <span>Travel &amp; Holidays</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main">
+          <ul class="nav-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#experiences">Experiences</a></li>
+            <li><a href="#hotels">Hotels (-10%)</a></li>
+            <li><a href="#memberships">Memberships</a></li>
+            <li><a href="#cruises">Cruises</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <select
+            class="control-pill"
+            id="currencySelect"
+            aria-label="Currency"
+          >
+            <option value="INR">INR ₹</option>
+            <option value="USD">USD $</option>
+            <option value="AED">AED</option>
+            <option value="CHF">CHF</option>
+          </select>
+          <button
+            class="icon-btn"
+            id="openHoldsBtn"
+            aria-label="Held quotes"
+            title="Held Quotes"
+          >
+            ♥ <span class="badge" id="holdBadge">0</span>
+          </button>
+          <a href="#contact" class="btn btn-gold btn-sm btn-desktop"
+            >Book Your Holiday</a
+          >
+          <button
+            class="icon-btn mobile-toggle"
+            id="openMobileBtn"
+            aria-label="Open menu"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav">
+      <button
+        class="icon-btn close-mobile"
+        id="closeMobileBtn"
+        aria-label="Close menu"
+      >
+        ✕
+      </button>
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#hotels">Hotels (-10%)</a>
+      <a href="#memberships">Memberships</a>
+      <a href="#launches">New 2026</a>
+      <a href="#cruises">Cruises</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Section dot navigation (right side) -->
+    <nav class="section-dots" id="sectionDots" aria-label="Sections"></nav>
+
+    <main id="top">
+      <!-- ================= 1. HERO SLIDER ================= -->
+      <section class="hero" id="hero">
+        <div class="hero-slides" id="heroSlides"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <div class="hero-kicker" id="heroKicker">
+              Maldives Overwater Sanctuaries
+            </div>
+            <p class="hero-eyebrow">
+              ELARIS – TRAVEL &amp; HOLIDAYS — Beyond Journeys
+            </p>
+            <h1>
+              YOUR WORLD.<br /><span class="text-gold"
+                >YOUR JOURNEY. YOUR EXPERIENCE.</span
+              >
+            </h1>
+            <p class="hero-sub">
+              Discover extraordinary destinations and redefine the way you
+              experience holidays with bespoke private itineraries and
+              world-class luxury memberships.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#destinations" class="btn btn-gold"
+                >Explore Destinations</a
+              >
+              <a href="#memberships" class="btn btn-outline-light"
+                >Discover Memberships</a
+              >
+            </div>
+          </div>
+
+          <div class="hero-controls">
+            <button
+              class="hero-arrow"
+              id="heroPrev"
+              aria-label="Previous slide"
+            >
+              ‹
+            </button>
+            <div class="hero-dots" id="heroDots"></div>
+            <button class="hero-arrow" id="heroNext" aria-label="Next slide">
+              ›
+            </button>
+          </div>
+
+          <div class="climate-ticker">
+            <span class="ticker-label">Live Sanctuary Climate:</span>
+            <div class="ticker-items" id="climateTicker"></div>
+          </div>
+
+          <form class="journey-finder" id="journeyFinder">
+            <div class="finder-field">
+              <label for="finderDest">Destination</label>
+              <select id="finderDest"></select>
+            </div>
+            <div class="finder-field">
+              <label for="finderExp">Experience</label>
+              <select id="finderExp">
+                <option>Luxury Holidays</option>
+                <option>Holiday Membership</option>
+                <option>Private Resorts</option>
+                <option>Cruises</option>
+                <option>College IV Trips</option>
+                <option>Corporate &amp; MICE</option>
+              </select>
+            </div>
+            <div class="finder-field">
+              <label for="finderGuests">Travellers</label>
+              <select id="finderGuests">
+                <option>2 Guests (Couple)</option>
+                <option>4 Guests (Family)</option>
+                <option>6+ Guests (Private Group)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-gold">
+              Explore Itineraries
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ================= 2. WELCOME / ABOUT ================= -->
+      <section class="section" id="about" data-label="About">
+        <div class="container about-grid">
+          <div class="about-visual reveal">
+            <img
+              id="highlightImg"
+              alt="Bespoke oceanfront pavilion"
+              loading="lazy"
+            />
+            <div class="highlight-card" id="highlightCard"></div>
+          </div>
+          <div class="reveal">
+            <div class="eyebrow">Welcome to ELARIS – Travel &amp; Holidays</div>
+            <h2 class="section-title">
+              Redefining Luxury Travel with Heart, Precision &amp; Global
+              Distinction.
+            </h2>
+            <p class="lead">
+              ELARIS – TRAVEL &amp; HOLIDAYS, powered by KAAVYA GROUPS, is an
+              international luxury travel and hospitality enterprise dedicated
+              to curating transcendent journeys. We believe true luxury is not
+              merely five-star amenities—it is the luxury of effortless time,
+              unparalleled access, and bespoke moments designed exclusively
+              around you.
+            </p>
+            <p class="muted">
+              From secluded overwater atolls in the Maldives and private
+              Matterhorn-facing chalets in Zermatt to majestic heritage palaces
+              across India, our hand-selected portfolios ensure that every
+              holiday becomes an enduring legacy.
+            </p>
+            <div class="feature-grid" id="aboutFeatures"></div>
+            <blockquote class="about-quote">
+              “We don’t just book rooms; we choreograph memories that stay
+              etched in the soul forever.”
+              <cite
+                >— ELARIS – TRAVEL &amp; HOLIDAYS · Powered by KAAVYA
+                GROUPS</cite
+              >
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 3. EXPERIENCES (DOMESTIC + IV + CATEGORIES) ================= -->
+      <section
+        class="section section-slate"
+        id="experiences"
+        data-label="Experiences"
+      >
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow" id="expEyebrow">
+                Bespoke Curation &amp; Domestic Luxury
+              </div>
+              <h2 class="section-title" id="expTitle">
+                Experiences Beyond Ordinary
+              </h2>
+              <p class="section-subtitle" id="expSub">
+                Explore our premier Indian domestic luxury itineraries spanning
+                Munnar, Udaipur, Coorg, Ladakh, Shimla, and Hampi, alongside
+                world-class bespoke holiday portfolios.
+              </p>
+            </div>
+          </div>
+
+          <!-- One row of tabs -->
+          <div class="exp-tabbar tabs-scroll" id="expModeTabs">
+            <button class="pill active" data-mode="luxe">
+              Domestic Travel
+            </button>
+            <button class="pill" data-mode="iv">College IV Trips</button>
+            <button class="pill" data-mode="all">All Experiences</button>
+            <button class="pill" data-mode="leisure">
+              Leisure &amp; Romantic
+            </button>
+            <button class="pill" data-mode="bespoke">Ultra-Bespoke</button>
+            <button class="pill" data-mode="corporate">
+              Corporate &amp; MICE
+            </button>
+          </div>
+          <div id="expStyleTabs" hidden></div>
+
+          <div class="exp-search">
+            <input
+              type="search"
+              class="search-input"
+              id="expSearch"
+              placeholder="Search itineraries, Indian states, departments, or experience styles..."
+            />
+            <select class="sort-select" id="expSort" aria-label="Sort">
+              <option value="featured">Sort: Recommended</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+
+          <!-- College IV header box (shown only on the IV tab) -->
+          <div class="iv-panel iv-hidden" id="ivPanel"></div>
+
+          <div class="meta-bar">
+            <span id="expCount"></span>
+            <span id="expMeta"
+              >Direct Executive Bookings · 10% Rate Advantage</span
+            >
+          </div>
+
+          <div class="carousel" data-carousel id="expCarousel">
+            <div class="car-track" id="expTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 4. DESTINATIONS — 3D GLOBE + WEATHER ================= -->
+      <section
+        class="section section-dark globe-section"
+        id="destinations"
+        data-label="Destinations"
+      >
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Global Sanctuaries &amp; Hubs</div>
+            <h2 class="section-title">Explore the World</h2>
+            <p class="section-subtitle">
+              Rotate our interactive 3D globe or select a destination below to
+              inspect our signature private sanctuaries, curated itineraries,
+              and exclusive luxury experiences.
+            </p>
+          </div>
+
+          <div class="pill-row tabs-scroll dest-pills" id="destPills"></div>
+
+          <div class="globe-layout">
+            <div class="globe-card">
+              <div class="globe-top">
+                <span class="globe-chip">🌐 Photorealistic 3D Earth</span>
+                <span class="globe-chip muted-chip"
+                  >Drag to rotate · Tap a pin</span
+                >
+              </div>
+              <div class="globe-tip" id="globeTip"></div>
+              <div class="globe-canvas" id="globeCanvas"></div>
+              <div class="globe-controls">
+                <button class="gbtn on" id="gReal" aria-pressed="true">
+                  🌍 Real Colour Earth
+                </button>
+                <button class="gbtn on" id="gArcs" aria-pressed="true">
+                  ✈ Jet Corridors
+                </button>
+                <button class="gbtn on" id="gSpin" aria-pressed="true">
+                  ⟳ Spinning
+                </button>
+                <button class="gbtn" id="gReset">Reset</button>
+              </div>
+            </div>
+
+            <div class="dest-panel" id="destPanel"></div>
+          </div>
+
+          <div class="radar-head">
+            <div>
+              <div class="eyebrow">
+                Live Climate &amp; Expedition Conditions
+              </div>
+              <h3 class="sub-title">Global Destination Weather Radar</h3>
+              <p class="section-subtitle">
+                Ocean lagoon temperatures, snow bases, and seasonal advisories
+                across our curated sanctuaries.
+              </p>
+            </div>
+            <div class="pill-row" id="unitToggle">
+              <button class="pill pill-sm active" data-unit="C">
+                °C (Celsius)
+              </button>
+              <button class="pill pill-sm" data-unit="F">
+                °F (Fahrenheit)
+              </button>
+            </div>
+          </div>
+          <div class="radar-strip" id="radarStrip"></div>
+        </div>
+      </section>
+
+      <!-- ================= 5. MEMBERSHIPS ================= -->
+      <section class="section" id="memberships" data-label="Memberships">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Exclusive Privileges</div>
+            <h2 class="section-title">Your Holiday Membership Journey</h2>
+            <p class="section-subtitle">
+              Lock in a decade of extraordinary memories. Kaavya Groups Holiday
+              Memberships give you guaranteed luxury room nights, dedicated
+              travel concierge assistance, and protected rates immune to
+              seasonal inflation.
+            </p>
+          </div>
+
+          <div class="carousel tiers-carousel" data-carousel>
+            <div class="car-track" id="tiersTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+
+          <div class="calc-panel">
+            <div class="calc-controls">
+              <div>
+                <div class="eyebrow">Interactive Estimator</div>
+                <h3 class="sub-title">
+                  Membership Value &amp; Inflation Hedge Calculator
+                </h3>
+                <p class="muted-light">
+                  Compare retail five-star booking tariffs against locked-in
+                  membership savings.
+                </p>
+              </div>
+              <div>
+                <div class="ctrl-label">Membership</div>
+                <div class="pill-row" id="calcTier"></div>
+              </div>
+              <div class="slider-group">
+                <label for="calcGuests"
+                  >Travelling Party Size
+                  <strong id="calcGuestsOut">2 Guests</strong></label
+                >
+                <input type="range" id="calcGuests" min="1" max="6" value="2" />
+              </div>
+              <div>
+                <div class="ctrl-label">Projected Hotel Inflation / Yr</div>
+                <div class="pill-row" id="calcInflation">
+                  <button class="pill pill-sm" data-inf="5">
+                    5% Conservative
+                  </button>
+                  <button class="pill pill-sm active" data-inf="9">
+                    9% Industry Avg
+                  </button>
+                  <button class="pill pill-sm" data-inf="15">
+                    15% Peak Suites
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="calc-result">
+              <div class="calc-metric">
+                <small>Locked Member Allocation</small
+                ><strong id="calcNights">—</strong
+                ><span id="calcEffective"></span>
+              </div>
+              <div class="calc-metric">
+                <small>Inflation-Adjusted Retail Cost</small
+                ><strong id="calcRetail">—</strong
+                ><span id="calcRetailNote"></span>
+              </div>
+              <div class="calc-metric highlight">
+                <small>Your Net Protected Savings</small
+                ><strong id="calcSavings">—</strong><span id="calcPct"></span>
+              </div>
+              <p class="tiny">
+                Zero annual maintenance fee surprises. Transparent legal
+                contracts.
+              </p>
+              <button class="btn btn-gold" id="calcBookBtn">
+                Book Gold Online →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 6. 3 & 4 STAR RESORT DIRECTORY ================= -->
+      <section class="section section-ivory" id="resorts" data-label="Resorts">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                Club Mahindra &amp; Sterling Resort Portfolio
+              </div>
+              <h2 class="section-title">
+                3-Star &amp; 4-Star Resort Directory
+              </h2>
+              <p class="section-subtitle">
+                Verified 3-Star and 4-Star properties with room categories,
+                sizes in sq.ft and daily experiences.
+              </p>
+            </div>
+            <div class="badge-stack">
+              <span class="tag-gold"
+                >Guaranteed 10% Less than MakeMyTrip &amp; Agoda</span
+              >
+              <span class="tag-outline"
+                >Verified 3-Star Gold &amp; 4-Star Luxury Certified</span
+              >
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <label
+              >Brand:
+              <select class="sort-select" id="resBrand">
+                <option value="all">All Brands</option>
+                <option>Club Mahindra</option>
+                <option>Sterling Holidays</option>
+              </select>
+            </label>
+            <label
+              >Rating:
+              <select class="sort-select" id="resRating">
+                <option value="all">All Ratings</option>
+                <option value="4">⭐ 4-Star</option>
+                <option value="3">⭐ 3-Star</option>
+              </select>
+            </label>
+            <label
+              >Location:
+              <select class="sort-select" id="resLoc">
+                <option value="all">All</option>
+                <option>Munnar</option>
+                <option>Coorg</option>
+                <option>Udaipur</option>
+                <option>Goa</option>
+                <option>Shimla</option>
+                <option>Kodaikanal</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="carousel" data-carousel>
+            <div class="car-track" id="resTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 7. NEWLY LAUNCHED 2026/2027 ================= -->
+      <section class="section section-dark" id="launches" data-label="New 2026">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Newly Launched 2026/2027 Collection</div>
+              <h2 class="section-title">
+                Inaugural Expeditions &amp; Domestic Luxury Itineraries
+              </h2>
+              <p class="section-subtitle">
+                Royal Rajasthan, Kerala Backwaters, Kashmir Alpine expeditions
+                alongside international private aircraft charters — engineered
+                exclusively by KAAVYA GROUPS with a guaranteed 10% direct rate
+                advantage over public booking platforms.
+              </p>
+            </div>
+          </div>
+          <div class="perk-strip">
+            <span>✓ 10% Less than MakeMyTrip &amp; Agoda Guaranteed</span>
+            <span>✓ Complimentary VIP Helicopter Transfers</span>
+            <span
+              >✓ 24/7 Dedicated Senior Concierge (<span
+                class="js-wa-display"
+              ></span
+              >)</span
+            >
+          </div>
+
+          <div class="pill-row tabs-scroll" id="expTabs"></div>
+
+          <div class="carousel" data-carousel>
+            <div class="car-track" id="launchTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+
+          <!-- Estimator -->
+          <div class="estimator">
+            <div class="est-form">
+              <div class="eyebrow">
+                Interactive Bespoke Expedition Estimator
+              </div>
+              <h3 class="sub-title">
+                Customize Your Journey &amp; Calculate Direct Savings
+              </h3>
+              <div class="form-grid">
+                <div class="form-field full">
+                  <label for="estExp">Select Inaugural Expedition Style</label>
+                  <select id="estExp"></select>
+                </div>
+                <div class="form-field full">
+                  <label for="estHub"
+                    >Preferred Private Jet / Flight Departure Hub</label
+                  >
+                  <select id="estHub"></select>
+                </div>
+                <div class="form-field">
+                  <label for="estNights">Duration</label>
+                  <select id="estNights">
+                    <option value="4">4 Nights</option>
+                    <option value="7" selected>7 Nights</option>
+                    <option value="14">14 Nights (Grand Tour)</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="estGuests">VIP Travellers</label>
+                  <select id="estGuests">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="10">10 Guests (Buyout)</option>
+                  </select>
+                </div>
+                <div class="form-field full">
+                  <label>Exclusive VIP Add-on Privileges</label>
+                  <div class="check-grid" id="estAddons"></div>
+                </div>
+              </div>
+            </div>
+            <div class="est-result">
+              <div class="eyebrow">Proposed Expedition Valuation</div>
+              <div class="est-row">
+                <span>Standard OTA / Agency Rate</span
+                ><strong class="strike" id="estOta">—</strong>
+              </div>
+              <div class="est-row">
+                <span>KAAVYA Direct 10% Advantage</span
+                ><strong class="green" id="estSaved">—</strong>
+              </div>
+              <div class="est-total">
+                <small>Total Bespoke Investment</small
+                ><strong id="estTotal">—</strong
+                ><span>Includes all taxes, flight permits &amp; concierge</span>
+              </div>
+              <button class="btn btn-wa" id="estWaBtn">
+                Send Estimate to WhatsApp
+              </button>
+              <button class="btn btn-outline-light" id="estDocketBtn">
+                Submit Custom Docket to Concierge
+              </button>
+              <p class="tiny">
+                Private Charter Accredited · Confidential Client Protection
+                Charter
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 8. NEFFIDITY PARTY CRUISES ================= -->
+      <section
+        class="section section-ocean"
+        id="cruises"
+        data-label="Neffidity Cruise"
+      >
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                Neffidity Cruise Collection · Kerala &amp; Goa
+              </div>
+              <h2 class="section-title">
+                Neffidity Cruise: Day &amp; Night Party Voyages
+              </h2>
+              <p class="section-subtitle">
+                Sail aboard our 135-foot tri-deck luxury super-cruisers through
+                Kochi's emerald backwaters and Goa's golden Arabian Sea
+                coastline — plunge pool day parties by afternoon and
+                concert-grade neon DJ night clubs after dark.
+              </p>
+            </div>
+          </div>
+
+          <div class="stat-row" id="neffStats"></div>
+
+          <div class="toolbar">
+            <div class="pill-row" id="neffWater">
+              <button class="pill pill-sm active" data-water="all">
+                All Waters
+              </button>
+              <button class="pill pill-sm" data-water="kerala">Kerala</button>
+              <button class="pill pill-sm" data-water="goa">Goa</button>
+            </div>
+            <div class="pill-row" id="neffType">
+              <button class="pill pill-sm active" data-type="all">
+                Day &amp; Night
+              </button>
+              <button class="pill pill-sm" data-type="day">☀ Day Party</button>
+              <button class="pill pill-sm" data-type="night">
+                ☾ Night Party
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel" data-carousel>
+            <div class="car-track" id="neffTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+
+          <div class="banner-link">
+            <div>
+              <div class="eyebrow">Multi-Night Mega Ocean Liner Experience</div>
+              <strong
+                >Looking for Multi-Night Ocean Cruises? Explore Cordilla Cruise
+                (MV Empress)</strong
+              >
+              <p>
+                2-to-5 night sailings across Mumbai, Goa, Kochi, Lakshadweep
+                &amp; Chennai.
+              </p>
+            </div>
+            <a href="#cordilla" class="btn btn-gold"
+              >Jump to Cordilla Cruise ↓</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 9. CORDILLA CRUISE ================= -->
+      <section
+        class="section section-darker"
+        id="cordilla"
+        data-label="Cordilla Cruise"
+      >
+        <div class="container">
+          <div class="cord-hero" id="cordHero">
+            <img
+              id="cordHeroImg"
+              alt="Cordilla Cruise MV Empress ocean liner"
+              loading="lazy"
+              onerror="this.classList.add('img-fail')"
+            />
+            <div class="cord-hero-in">
+              <div class="eyebrow" id="cordHeroEyebrow"></div>
+              <h2 class="section-title" id="cordHeroTitle"></h2>
+              <p id="cordHeroText"></p>
+              <div class="cord-hero-btns">
+                <button class="btn btn-gold" data-go-panel="tour">
+                  ◎ Launch 360° Virtual Tour
+                </button>
+                <button class="btn btn-outline-light" data-go-panel="itins">
+                  Explore 2026–2027 Sailings
+                </button>
+                <button class="btn btn-outline-light" data-go-panel="fare">
+                  Calculate Cabin Fare (-10% KAAVYA Rate)
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-row" id="cordStats"></div>
+
+          <!-- Cordilla tabbed panels: each panel is one "slide" -->
+          <div class="pill-row tabs-scroll" id="cordTabs">
+            <button class="pill active" data-panel="gallery">
+              Ship Gallery &amp; Specs
+            </button>
+            <button class="pill" data-panel="routes">Route Map</button>
+            <button class="pill" data-panel="itins">
+              Itineraries &amp; Ports
+            </button>
+            <button class="pill" data-panel="rooms">
+              Staterooms &amp; 3D Cabin
+            </button>
+            <button class="pill" data-panel="tour">360° Virtual Tour</button>
+            <button class="pill" data-panel="venues">
+              Dining &amp; Venues
+            </button>
+            <button class="pill" data-panel="fare">Fare Calculator</button>
+          </div>
+
+          <div class="cord-panels">
+            <!-- Gallery & specs -->
+            <div class="cord-panel active" data-panel="gallery">
+              <div class="pill-row" id="cordGalTabs">
+                <button class="pill pill-sm active" data-cat="all">All</button>
+                <button class="pill pill-sm" data-cat="ship">
+                  Ship &amp; Decks
+                </button>
+                <button class="pill pill-sm" data-cat="dining">
+                  Dining &amp; Theatre
+                </button>
+                <button class="pill pill-sm" data-cat="rooms">
+                  Staterooms
+                </button>
+              </div>
+              <div class="carousel" data-carousel>
+                <div class="car-track" id="cordGalTrack"></div>
+                <div class="car-nav">
+                  <button class="car-btn prev" aria-label="Previous">‹</button>
+                  <div class="car-progress"><span></span></div>
+                  <button class="car-btn next" aria-label="Next">›</button>
+                </div>
+              </div>
+              <div class="two-col">
+                <div class="glass-card">
+                  <div class="eyebrow">Naval Architecture</div>
+                  <h3 class="sub-title">MV Empress Ship Facts</h3>
+                  <dl class="facts" id="cordFacts"></dl>
+                </div>
+                <div class="glass-card">
+                  <div class="eyebrow">11-Deck Ship Directory</div>
+                  <div class="pill-row deck-tabs" id="deckTabs"></div>
+                  <div id="deckInfo"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Routes -->
+            <div class="cord-panel" data-panel="routes">
+              <div class="eyebrow">Interactive Nautical Route Chart</div>
+              <h3 class="sub-title">
+                Coastal Voyages · Ocean Tracks, Stopover Berths &amp; Hotspots
+              </h3>
+              <div class="route-map" id="routeMap"></div>
+            </div>
+
+            <!-- Itineraries -->
+            <div class="cord-panel" data-panel="itins">
+              <h3 class="sub-title">
+                Cordilla Ocean Itineraries &amp; Ports of Call
+              </h3>
+              <div class="pill-row" id="portTabs">
+                <button class="pill pill-sm active" data-port="all">
+                  All Ports
+                </button>
+                <button class="pill pill-sm" data-port="Mumbai">Mumbai</button>
+                <button class="pill pill-sm" data-port="Goa">Goa</button>
+                <button class="pill pill-sm" data-port="Kochi">Kochi</button>
+                <button class="pill pill-sm" data-port="Lakshadweep">
+                  Lakshadweep
+                </button>
+                <button class="pill pill-sm" data-port="Chennai">
+                  Chennai
+                </button>
+              </div>
+              <div class="carousel" data-carousel>
+                <div class="car-track" id="itinTrack"></div>
+                <div class="car-nav">
+                  <button class="car-btn prev" aria-label="Previous">‹</button>
+                  <div class="car-progress"><span></span></div>
+                  <button class="car-btn next" aria-label="Next">›</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Staterooms -->
+            <div class="cord-panel" data-panel="rooms">
+              <p class="section-subtitle">
+                Choose from cozy Interior Retreats, panoramic Ocean-View rooms,
+                private-veranda Mini Suites, or our signature 490 sq. ft.
+                Chairman's Presidential Ocean Suite with dedicated 24-hour
+                butler and priority shore tenders.
+              </p>
+              <div class="carousel" data-carousel>
+                <div class="car-track" id="cabinTrack"></div>
+                <div class="car-nav">
+                  <button class="car-btn prev" aria-label="Previous">‹</button>
+                  <div class="car-progress"><span></span></div>
+                  <button class="car-btn next" aria-label="Next">›</button>
+                </div>
+              </div>
+              <div class="stateroom-3d mt" id="stateroom3d"></div>
+            </div>
+
+            <!-- 360 tour -->
+            <div class="cord-panel" data-panel="tour">
+              <div class="eyebrow">Interactive 360° Virtual Tour</div>
+              <h3 class="sub-title">
+                Explore MV Empress: 360° Ship Virtual Tour
+              </h3>
+              <p class="section-subtitle">
+                Drag freely in 360° through the heated Lido Pool Deck, Starlight
+                Dining Lounge, and Forward Sky Observation Bow. Click in-scene
+                portals to walk from deck to deck.
+              </p>
+              <div class="ship-tour mt-sm" id="shipTour"></div>
+            </div>
+
+            <!-- Venues -->
+            <div class="cord-panel" data-panel="venues">
+              <p class="section-subtitle">
+                Every Cordilla voyage blends theatrical magic at the 830-seat
+                Marquee Theatre, pool deck DJ festivals under open tropical
+                stars, international casino tables, Pan-Asian teppanyaki, and
+                Starlight Restaurant feasts.
+              </p>
+              <div class="pill-row" id="venueTabs">
+                <button class="pill pill-sm active" data-cat="all">All</button>
+                <button class="pill pill-sm" data-cat="entertainment">
+                  Entertainment
+                </button>
+                <button class="pill pill-sm" data-cat="dining">Dining</button>
+                <button class="pill pill-sm" data-cat="wellness">
+                  Wellness &amp; Adventure
+                </button>
+              </div>
+              <div class="carousel" data-carousel>
+                <div class="car-track" id="venueTrack"></div>
+                <div class="car-nav">
+                  <button class="car-btn prev" aria-label="Previous">‹</button>
+                  <div class="car-progress"><span></span></div>
+                  <button class="car-btn next" aria-label="Next">›</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Fare calculator -->
+            <div class="cord-panel" data-panel="fare">
+              <div class="estimator">
+                <div class="est-form">
+                  <div class="eyebrow">Instant Voyage Estimator</div>
+                  <h3 class="sub-title">
+                    Configure &amp; Reserve Your Cordilla Sailing
+                  </h3>
+                  <span class="tag-gold"
+                    >Kids Cruise Free (Port Taxes Only)</span
+                  >
+                  <div class="form-grid mt-sm">
+                    <div class="form-field full">
+                      <label for="fareRoute">Select Sea Route</label>
+                      <select id="fareRoute"></select>
+                    </div>
+                    <div class="form-field full">
+                      <label for="fareCabin">Select Cabin / Suite Class</label>
+                      <select id="fareCabin"></select>
+                    </div>
+                    <div class="form-field">
+                      <label for="fareAdults">Adults</label>
+                      <input
+                        type="number"
+                        id="fareAdults"
+                        min="1"
+                        max="8"
+                        value="2"
+                      />
+                    </div>
+                    <div class="form-field">
+                      <label for="fareKids">Kids (&lt;12)</label>
+                      <input
+                        type="number"
+                        id="fareKids"
+                        min="0"
+                        max="6"
+                        value="0"
+                      />
+                    </div>
+                    <div class="form-field">
+                      <label for="fareDate">Sail Date</label>
+                      <input type="date" id="fareDate" />
+                    </div>
+                    <div class="form-field">
+                      <label class="switch">
+                        <input type="checkbox" id="fareMember" checked />
+                        <span>Apply KAAVYA -10% Member Privilege</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <div class="est-result">
+                  <div class="eyebrow" id="fareLabel">
+                    Estimated All-Inclusive Cruise Quote
+                  </div>
+                  <div class="est-total">
+                    <strong id="fareTotal">—</strong
+                    ><span class="strike" id="fareOrig"></span>
+                  </div>
+                  <p class="tiny">
+                    Includes accommodations, Starlight dining, Broadway theatre
+                    &amp; pool deck concerts
+                  </p>
+                  <button class="btn btn-wa" id="fareWaBtn">
+                    WhatsApp Desk
+                  </button>
+                  <button class="btn btn-gold" id="fareBookBtn">
+                    Reserve Cordilla Cabin
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10. HOTELS -10% vs OTA ================= -->
+      <section class="section" id="hotels" data-label="Hotels -10%">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">
+                Guaranteed 10% Less Than MakeMyTrip, Agoda &amp; Hotel Apps
+              </div>
+              <h2 class="section-title">
+                OTA Price Comparison &amp; Sanctuaries
+              </h2>
+              <p class="section-subtitle">
+                Compare rates across MakeMyTrip, Agoda, and Official Brand Apps.
+                KAAVYA members unlock direct access at 10% below the lowest
+                available public rate, backed by our Best Price Guarantee and
+                VIP perks.
+              </p>
+            </div>
+          </div>
+          <div class="feature-grid four" id="otaBenefits"></div>
+
+          <div class="toolbar">
+            <div class="pill-row tabs-scroll" id="hotelTabs"></div>
+            <div class="toolbar-right">
+              <input
+                type="search"
+                class="search-input"
+                id="hotelSearch"
+                placeholder="Search hotel, destination..."
+              />
+              <select class="sort-select" id="hotelSort" aria-label="Sort">
+                <option value="savings">Highest Savings (-10%)</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="carousel" data-carousel>
+            <div class="car-track" id="hotelTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+
+          <div class="policy-card">
+            <strong>Our 10% Price Advantage Guarantee Policy</strong>
+            <p id="pricePolicy"></p>
+            <p class="tiny">
+              OTA rates shown are indicative reference prices and may change.
+              Final rates are confirmed at the time of booking.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 11. SIGNATURE ARCHITECTURE ================= -->
+      <section
+        class="section section-dark"
+        id="architecture"
+        data-label="Architecture"
+      >
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Immersive Architectural Portfolio</div>
+              <h2 class="section-title">Inspect 5-Star Hotel Architecture</h2>
+              <p class="section-subtitle">
+                Maldives Overwater Villas, Swiss Alps Ski Chalets, Dubai Marina
+                Sail Towers, and Lake Pichola Royal Palaces.
+              </p>
+            </div>
+          </div>
+
+          <div class="arch-stage" id="archStage"></div>
+          <div class="pill-row tabs-scroll" id="archTabs"></div>
+
+          <div class="two-col mt">
+            <div>
+              <h3 class="sub-title">
+                Bespoke Furnishings &amp; Architectural Inclusions
+              </h3>
+              <ol class="num-list" id="archFurnish"></ol>
+            </div>
+            <div>
+              <h3 class="sub-title">Room Vantage Points</h3>
+              <div class="carousel" data-carousel>
+                <div class="car-track" id="vantageTrack"></div>
+                <div class="car-nav">
+                  <button class="car-btn prev" aria-label="Previous">‹</button>
+                  <div class="car-progress"><span></span></div>
+                  <button class="car-btn next" aria-label="Next">›</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="tiny mt">
+            All villas constructed under KAAVYA GROUPS private architectural
+            reserves with certified marine ecology standards.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= 12. GALLERY SLIDESHOW ================= -->
+      <section class="section section-ivory" id="gallery" data-label="Gallery">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Moments of Transcendence</div>
+            <h2 class="section-title">Gallery of Extraordinary Moments</h2>
+            <p class="section-subtitle">
+              A curated photographic record of authentic vistas, private
+              retreats, and transcendent holiday experiences across our global
+              destinations.
+            </p>
+          </div>
+          <div class="pill-row center tabs-scroll" id="galTabs"></div>
+          <div
+            class="carousel gallery-carousel"
+            data-carousel
+            data-autoplay="5000"
+          >
+            <div class="car-track" id="galTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 13. WHY ELARIS ================= -->
+      <section class="section" id="why" data-label="Why ELARIS">
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">The ELARIS Standard</div>
+            <h2 class="section-title">Why ELARIS – Travel &amp; Holidays</h2>
+            <p class="section-subtitle">
+              In an era of generic online booking engines, we provide the rarity
+              of high-touch human expertise, verified luxury inventory, and
+              obsessive attention to every logistical detail.
+            </p>
+          </div>
+          <div class="carousel" data-carousel>
+            <div class="car-track" id="pillarTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 14. TESTIMONIALS ================= -->
+      <section
+        class="section section-dark"
+        id="testimonials"
+        data-label="Stories"
+      >
+        <div class="container">
+          <div class="section-head center">
+            <div class="eyebrow">Voices of Distinction</div>
+            <h2 class="section-title">Memories That Last Forever</h2>
+            <p class="section-subtitle">
+              Stories from patrons, executives, and families who entrust their
+              most cherished leisure moments to ELARIS – Travel &amp; Holidays.
+            </p>
+          </div>
+          <div
+            class="carousel testimonial-carousel"
+            data-carousel
+            data-autoplay="7000"
+          >
+            <div class="car-track" id="testTrack"></div>
+            <div class="car-nav">
+              <button class="car-btn prev" aria-label="Previous">‹</button>
+              <div class="car-progress"><span></span></div>
+              <button class="car-btn next" aria-label="Next">›</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 15. CONTACT ================= -->
+      <section class="section" id="contact" data-label="Contact">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Begin Your Journey</div>
+              <h2 class="section-title">Let's Plan Your Next Journey</h2>
+              <p class="section-subtitle">
+                Our Senior Journey Planners craft each itinerary with care and
+                discretion. Submit your travel parameters below or connect
+                instantly via WhatsApp.
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="eyebrow">ELARIS Concierge Desk</div>
+              <h3 class="sub-title">Direct Travel Specialists</h3>
+              <p class="muted-light">
+                Connect with our advisors for bespoke memberships, private jet
+                charters, wedding buyouts, and personalized corporate retreats.
+              </p>
+              <div class="contact-lines" id="contactLines"></div>
+              <div class="note-box">
+                <strong>Immediate Response Guarantee:</strong> Every enquiry is
+                acknowledged within 90 minutes by a dedicated senior travel
+                consultant. No automated runarounds.
+              </div>
+              <a
+                class="btn btn-wa"
+                id="contactWaBtn"
+                target="_blank"
+                rel="noopener"
+                >Chat Instantly on WhatsApp</a
+              >
+            </div>
+
+            <form class="inquiry-form" id="inquiryForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="inqName">Full Name *</label>
+                  <input
+                    id="inqName"
+                    type="text"
+                    placeholder="e.g. Vikramaditya Singhania"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="inqPhone"
+                    >Mobile Number (with Country Code) *</label
+                  >
+                  <input
+                    id="inqPhone"
+                    type="tel"
+                    placeholder="e.g. +91 98765 43210"
+                  />
+                </div>
+                <div class="form-field full">
+                  <label for="inqEmail">Email Address *</label>
+                  <input
+                    id="inqEmail"
+                    type="email"
+                    placeholder="e.g. vikram@horizon.com"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="inqDest">Preferred Destination</label>
+                  <select id="inqDest"></select>
+                </div>
+                <div class="form-field">
+                  <label for="inqDate">Anticipated Travel Date</label>
+                  <input id="inqDate" type="date" />
+                </div>
+                <div class="form-field">
+                  <label for="inqGuests">Number of Travellers</label>
+                  <input id="inqGuests" type="number" min="1" value="2" />
+                </div>
+                <div class="form-field">
+                  <label for="inqService"
+                    >Interested Service / Membership</label
+                  >
+                  <select id="inqService">
+                    <option>Luxury Holidays (Ultra-Bespoke)</option>
+                    <option>Silver Membership</option>
+                    <option>Gold Membership</option>
+                    <option>Platinum Membership</option>
+                    <option>Newly Launched Expedition</option>
+                    <option>Neffidity Party Cruise</option>
+                    <option>Cordilla Cruise</option>
+                    <option>Hotel Booking (-10%)</option>
+                    <option>College IV Trip</option>
+                    <option>Corporate &amp; MICE</option>
+                  </select>
+                </div>
+                <div class="form-field full">
+                  <label for="inqNotes"
+                    >Bespoke Requests &amp; Special Preferences</label
+                  >
+                  <textarea
+                    id="inqNotes"
+                    rows="3"
+                    placeholder="e.g. Anniversary celebration, overwater villa with sunset orientation, private helicopter transfers..."
+                  ></textarea>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold">
+                  Submit Enquiry
+                </button>
+                <button type="button" class="btn btn-wa" id="inqWaBtn">
+                  WhatsApp Us
+                </button>
+              </div>
+              <div class="form-status" id="formStatus"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <div class="brand">
+              <div class="brand-mark">E</div>
+              <div class="brand-text">
+                <strong>ELARIS</strong><span>Beyond Journeys</span>
+              </div>
+            </div>
+            <p>
+              An international luxury travel, private villa sanctuary, and
+              holiday membership enterprise crafting unforgettable bespoke
+              journeys across the globe.
+            </p>
+            <p class="tiny">
+              Powered by KAAVYA GROUPS · IATA Accredited Network · Five-Star
+              Audited
+            </p>
+            <p class="tiny" id="footAddress"></p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigation</h4>
+            <ul>
+              <li><a href="#destinations">Destinations</a></li>
+              <li><a href="#experiences">Experiences</a></li>
+              <li><a href="#memberships">Memberships</a></li>
+              <li>
+                <a href="#launches"
+                  >Newly Launched 2026 <em class="new">New</em></a
+                >
+              </li>
+              <li>
+                <a href="#cruises">Neffidity Cruise (Kerala &amp; Goa)</a>
+              </li>
+              <li><a href="#cordilla">Cordilla Cruise · MV Empress</a></li>
+              <li><a href="#resorts">Resorts</a></li>
+              <li><a href="#hotels">Hotels (-10%) · OTA Beat</a></li>
+              <li><a href="#architecture">Architecture Suite</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Governance &amp; Policies</h4>
+            <ul>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms and Conditions</a></li>
+              <li><a href="#contact">Concierge Desk</a></li>
+              <li><a href="#">Membership Protection Charter</a></li>
+            </ul>
+            <h4 class="mt">Follow Us</h4>
+            <ul id="socialList"></ul>
+          </div>
+          <div class="footer-col">
+            <h4>The Private Gazette</h4>
+            <p>
+              Receive quarterly private invitations to newly unlocked atolls,
+              seasonal chalets, and member events.
+            </p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="Enter executive email..."
+                required
+                aria-label="Email"
+              />
+              <button type="submit" class="btn btn-gold btn-sm">Join</button>
+            </form>
+            <p class="tiny">Strictly zero spam. Discretion respected.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="yearSpan"></span> ELARIS – TRAVEL &amp; HOLIDAYS. All
+            rights reserved. · Powered by KAAVYA GROUPS</span
+          >
+          <a href="#top">Back to Top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================= MODAL (details popups) ================= -->
+    <div class="overlay" id="modalOverlay" role="dialog" aria-modal="true">
+      <div class="modal">
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          ✕
+        </button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <!-- Held quotes drawer -->
+    <div
+      class="overlay drawer-overlay"
+      id="holdsOverlay"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="drawer">
+        <div class="drawer-head">
+          <h3>Held Quotes</h3>
+          <button class="modal-close static" id="holdsClose" aria-label="Close">
+            ✕
+          </button>
+        </div>
+        <div class="drawer-items" id="holdsItems"></div>
+        <button class="btn btn-gold" id="holdsEnquire">
+          Enquire About Held Quotes
+        </button>
+      </div>
+    </div>
+
+    <a
+      class="fab-wa"
+      id="fabWa"
+      target="_blank"
+      rel="noopener"
+      aria-label="WhatsApp Concierge"
+      >✆ WhatsApp</a
+    >
+    <div class="toast" id="toast"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/globe.js"></script>
+    <script src="js/cruise3d.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
